@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b86159384a4f7ea61fc1543b633d2d, type: 3}
+  m_Name: RouletteTextCatalog
+  m_EditorClassIdentifier: 
+  ready: Ready.
+  spinUnavailable: Spin is not available yet.
+  rouletteInstallerMissing: Roulette installer is not assigned.
+  bettingFlowMissing: Betting flow is not assigned.
+  noBetsPlaced: No bets were placed.
+  spinPresentationStarted: Spin presentation started. Result will be shown when the ball settles.
+  clearedForcedPocket: Cleared queued forced pocket. Next spin will be random unless queued again.
+  roundCompletionSaveTrigger: round completion
+  flowRoundCompletionSaveTrigger: flow round completion
+  invalidScreenStateBetTemplate: Cannot place bets while the screen state is '{0}'.
+  refundedActiveBetsTemplate: Refunded {0} and cleared active bets.
+  selectedChipTemplate: Selected chip value {0}.
+  invalidPocketTemplate: "'{0}' is not a valid roulette pocket label."
+  queuedForcedPocketTemplate: Queued forced pocket {0} for the next spin.
+  placedBetTemplate: "Placed {0} on {1}. Stake on bet is now {2}. Bankroll: {3}."
+  variantAlreadySelectedTemplate: Variant already set to {0}.
+  variantSwitchedTemplate: Switched to {0}. Any active bets were refunded.
+  winBannerTemplate: YOU WIN {0}
+  freshSessionTemplate: Started a fresh {0} session. History, statistics, active bets, and saved data are cleared.
+  autoSaveFailureTemplate: "[Roulette Save] Auto-save failed after {0}. {1}"
+  autoLoadFailureTemplate: "[Roulette Save] Auto-load failed. {0}"
+  invalidDebugPocketTemplate: "[Roulette] Could not parse forced debug pocket '{0}'. Falling back to random."
+  unsupportedForcedPocketTemplate: "[Roulette] Forced pocket '{0}' is invalid for {1}. {2}"
+  spinDependenciesMissing: Spin presentation dependencies are not ready.
+  spinAlreadyActive: A spin presentation is already in progress.
+  spinInstallerMissing: No RouletteGameInstaller was found for the spin presentation.
+  invalidSpinPhaseTemplate: Cannot start a spin while the phase is '{0}'.

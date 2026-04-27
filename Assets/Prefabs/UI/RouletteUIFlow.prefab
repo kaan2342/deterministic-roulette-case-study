@@ -1,0 +1,328 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5684735357398014010
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2769595232237264072}
+  - component: {fileID: 8822748928324905499}
+  - component: {fileID: 2150302623885615097}
+  - component: {fileID: 567066646776631694}
+  m_Layer: 0
+  m_Name: RouletteUIFlow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2769595232237264072
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5684735357398014010}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8822748928324905499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5684735357398014010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 299eaa87657142878ea444eb37162ffe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  installer: {fileID: 0}
+  spinPresentation: {fileID: 0}
+  screenController: {fileID: 2150302623885615097}
+  cameraTransitionController: {fileID: 0}
+  hudController: {fileID: 567066646776631694}
+--- !u!114 &2150302623885615097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5684735357398014010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f15ec489cd047afa964b3c3da081ba4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bettingSlideGroups:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  additionalBettingCanvasGroups: []
+  nonCanvasGameplayObjectsToToggle: []
+  resultRevealView: {fileID: 0}
+  setBettingVisibleOnAwake: 1
+--- !u!114 &567066646776631694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5684735357398014010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82e068457fa7495c98019f40d74c7239, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  installer: {fileID: 0}
+  flowController: {fileID: 8822748928324905499}
+  totalBalanceText: {fileID: 0}
+  currentBetText: {fileID: 0}
+  optionalStatusText: {fileID: 0}
+  winBannerGroup: {fileID: 0}
+  winBannerText: {fileID: 0}
+  spinButton: {fileID: 0}
+  undoButton: {fileID: 0}
+  doubleBetButton: {fileID: 0}
+  repeatBetButton: {fileID: 0}
+  clearBetButton: {fileID: 0}
+  chipButtons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  betButtons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  chipStackBindings:
+  - BetId: straight:0
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:3
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:2
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:1
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:6
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:5
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:4
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:9
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:8
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:7
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:12
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:11
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:10
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:15
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:14
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:13
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:18
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:17
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:16
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:21
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:20
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:19
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:24
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:23
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:22
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:27
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:26
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:25
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:30
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:29
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:28
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:33
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:32
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:31
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:36
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:35
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: straight:34
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:column3
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:column2
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:column1
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:dozen1
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:dozen2
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:dozen3
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:low
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:even
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:red
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:black
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:odd
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  - BetId: outside:high
+    CanvasGroup: {fileID: 0}
+    AmountText: {fileID: 0}
+  historyEntries:
+  - CanvasGroup: {fileID: 0}
+    Background: {fileID: 0}
+    NumberText: {fileID: 0}
+  - CanvasGroup: {fileID: 0}
+    Background: {fileID: 0}
+    NumberText: {fileID: 0}
+  - CanvasGroup: {fileID: 0}
+    Background: {fileID: 0}
+    NumberText: {fileID: 0}
+  - CanvasGroup: {fileID: 0}
+    Background: {fileID: 0}
+    NumberText: {fileID: 0}
+  - CanvasGroup: {fileID: 0}
+    Background: {fileID: 0}
+    NumberText: {fileID: 0}
+  - CanvasGroup: {fileID: 0}
+    Background: {fileID: 0}
+    NumberText: {fileID: 0}
+  - CanvasGroup: {fileID: 0}
+    Background: {fileID: 0}
+    NumberText: {fileID: 0}

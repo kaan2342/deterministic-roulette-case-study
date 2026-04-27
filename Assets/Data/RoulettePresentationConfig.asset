@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0e33188a15447979d9c23f12ec29256, type: 3}
+  m_Name: RoulettePresentationConfig
+  m_EditorClassIdentifier: 
+  postResultHoldDuration: 1
+  autoOpenNextRoundAfterPresentation: 1
+  logSpinPlanToConsole: 0
+  zeroPocketAngleDegrees: 216.3
+  pocketIndicesAdvanceClockwise: 0
+  landingAngleDegrees: 0
+  useVariableLandingAngles: 1
+  useFullWheelLandingAngleVariation: 1
+  minimumLandingAngleDeltaDegrees: 45
+  landingAngleOffsetRangeDegrees: {x: -110, y: 110}
+  pocketLocalOffsetRangeDegrees: {x: -1.1, y: 1.1}
+  wheelExtraRotationRange: {x: 6, y: 9}
+  ballExtraRotationRange: {x: 8, y: 11}
+  ballDurationScale: 1.25
+  wheelDurationRatioOfBall: 0.62
+  minimumBallAfterWheelStopSeconds: 1.35
+  orbitDurationRangeSeconds: {x: 2.2, y: 2.9}
+  dropDurationRangeSeconds: {x: 0.7, y: 0.95}
+  settleDurationRangeSeconds: {x: 0.45, y: 0.7}
+  outerBallRadius: 0.6
+  innerBallRadius: 0.34
+  outerBallHeight: 0.04
+  innerBallHeight: 0.01
+  indicatorHeight: 0.06
+  orbitClockwise: 0
+  angularDecelerationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 3.15
+      outSlope: 3.15
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.58
+      value: 0.78
+      inSlope: 1.1
+      outSlope: 1.1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.86
+      value: 0.96
+      inSlope: 0.28
+      outSlope: 0.28
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  fastOrbitCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  dropCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  settleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  rimOutwardPressure: 0.014
+  outerTrackBobAmplitude: 0.006
+  dropLiftHeight: 0.01
+  dropAngleRattleDegrees: 4.5
+  dropRadiusRattle: 0.014
+  dropHeightRattle: 0.012
+  settleAngleWobbleDegrees: 3
+  settleRadiusWobble: 0.007
+  settleBounceHeight: 0.006
+  rotateBallVisual: 1
+  visualRollRadius: 0.018
+  fallbackBallScale: 0.04
+  fallbackBallColor: {r: 0.95, g: 0.95, b: 0.95, a: 1}
+  spinClockwise: 0
+  spinProgressCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  indicatorDiameter: 0.028
+  indicatorThickness: 0.003
+  indicatorRadiusOffset: 0.02
+  labelHeightOffset: 0.045
+  labelCharacterSize: 0.013
+  labelTextColor: {r: 0.98, g: 0.95, b: 0.85, a: 1}
+  drawCalibrationGizmos: 1
+  visualWheelVariant: 0
+  gizmoMarkerRadius: 0.0075
+  landingGizmoColor: {r: 0.2, g: 1, b: 0.8, a: 1}
+  wheelPocketGizmoColor: {r: 1, g: 0.75, b: 0.15, a: 0.85}
+  orbitGizmoColor: {r: 0.45, g: 0.9, b: 1, a: 0.55}
+  previewPocketLabel: 0
+  previewPocketGizmoColor: {r: 1, g: 0.95, b: 0.15, a: 1}
